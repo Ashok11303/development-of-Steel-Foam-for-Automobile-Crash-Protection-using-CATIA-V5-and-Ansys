@@ -15,7 +15,9 @@ production.
 # Results 
 ### Figure 1: 3D CAD model of steel foam with random pores (CATIA V5)
 <img width="624" height="332" alt="image" src="https://github.com/user-attachments/assets/715a3593-40d2-4c52-86e8-95cee8b6ac15" />
+
 ### Figure 2: Meshing of the foam model (ANSYS)
 <img width="890" height="566" alt="image" src="https://github.com/user-attachments/assets/160c8c41-1f91-4dcc-bc7d-0b80749ed6c7" />
+
 ### Figure 3: Total deformation contour under compressive loading (ANSYS)
 <img width="584" height="507" alt="image" src="https://github.com/user-attachments/assets/a407bf90-c985-4833-8315-d7e76c880dd7" />
